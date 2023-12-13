@@ -1,5 +1,5 @@
 Welcome to the Wordlist_generator wiki!
-# Disclaimer⚠️: [**This is still under Construction**,"we will update it soon"*Need your support*]
+# Disclaimer⚠️: [**This is still under Construction**,we will update it soon ➤*Need your support*]
 
 # Frequently Asked Questions (FAQ) and Security Matters
 
